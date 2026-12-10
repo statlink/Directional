@@ -11,8 +11,8 @@ Circular-linear regression, spherical-spherical regression, spherical regression
 \tabular{ll}{
 Package: \tab Directional\cr
 Type: \tab Package\cr
-Version: \tab 8.1\cr
-Date: \tab 2026-11-25\cr
+Version: \tab 8.2\cr
+Date: \tab 2026-12-11\cr
 License: \tab GPL-2\cr
 }
 }
