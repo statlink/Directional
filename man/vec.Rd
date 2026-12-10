@@ -32,9 +32,6 @@ For example, if you want 10 unit vectors purpendicualr to the x put vec(x, 10, 9
 
 \value{
 A list including:
-\item{runtime}{
-The runtime of the procedure.
-}
 \item{crit}{
 The calculated angle between the given unit vector and each of the generated unit vectors.
 }
@@ -46,7 +43,7 @@ A matrix with the n unit vectors.
 \author{
 Michail Tsagris.
 
-R implementation and documentation: Michail Tsagris \email{mtsagris@uoc.gr} and Giorgos Athineou <gioathineou@gmail.com>.
+R implementation and documentation: Michail Tsagris \email{mtsagris@uoc.gr}.
 }
 
 %\note{
