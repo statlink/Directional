@@ -39,16 +39,21 @@ The tolerance value at which to terminate the iterations.
 }
 
 \details{
-A log-likelihood ratio based test for the equality of two location parameters, assuming that the data in each group follow the spherical Cauchy of the Poisson kernel-based distribution. Bootstrap is also offered.
+A log-likelihood ratio based test for the equality of two location parameters,
+assuming that the data in each group follow the spherical Cauchy of the Poisson
+kernel-based distribution. Bootstrap is also offered.
 
 For the von Mises-Fisher distribution we do the same, but for the mean direction.
 
-The functions sp2() and pk2() estimate the common location of the two groups assuming unequal concentration parameters. These functions are used the compute the log-likelihood under the null hypothesis.
-So does the function vmf2(), but the mean direction.
+The functions sp2() and pk2() estimate the common location of the two groups
+assuming unequal concentration parameters. These functions are used the compute
+the log-likelihood under the null hypothesis. So does the function vmf2(), but
+for the mean direction.
 }
 
 \value{
-The result of the spcauchy2test(), pkbd2test() and vmf2test() functions is an "htest"class object. Thus it returns a list including:
+The result of the spcauchy2test(), pkbd2test() and vmf2test() functions is an
+"htest"class object. Thus it returns a list including:
 \item{statistic}{
 The test statistic value.
 }
@@ -72,16 +77,18 @@ The result of the sp2(), pk2() and vmf2 functions is a list including:
 The common location parameter, for both samples, under the null hypothesis.
 }
 \item{rho1}{
-The concentration parameter of the first group, asusming a common location parameter.
+The concentration parameter of the first group, assuming a common location parameter.
 }
 \item{rho2}{
-The concentration parameter of the second group, asusming a common location parameter.
+The concentration parameter of the second group, assuming a common location parameter.
 }
 \item{kappa11}{
-The concentration parameter (assuming the von Mises-Fisher distribution) of the first group, asusming a common location parameter.
+The concentration parameter (assuming the von Mises-Fisher distribution) of the first group,
+assuming a common location parameter.
 }
 \item{kappa2}{
-The concentration parameter (assuming the von Mises-Fisher distribution) of the second group, asusming a common location parameter.
+The concentration parameter (assuming the von Mises-Fisher distribution) of the second group,
+assuming a common location parameter.
 }
 \item{loglik}{
 The log-likelihood of the whole sample, asusming a common location (or mean direction) parameter.
@@ -89,12 +96,15 @@ The log-likelihood of the whole sample, asusming a common location (or mean dire
 }
 
 \references{
-Kato S. and McCullagh P. (2020). Some properties of a Cauchy family on the sphere derived from the Mobius transformations. Bernoulli, 26(4): 3224--3248.
+Kato S. and McCullagh P. (2020). Some properties of a Cauchy family on the sphere derived
+from the Mobius transformations. Bernoulli, 26(4): 3224--3248.
 
-Golzy M. and Markatou M. (2020). Poisson kernel-based clustering on the sphere: convergence properties,
-identifiability, and a method of sampling. Journal of Computational and Graphical Statistics, 29(4): 758--770.
+Golzy M. and Markatou M. (2020). Poisson kernel-based clustering on the sphere:
+convergence properties, identifiability, and a method of sampling.
+Journal of Computational and Graphical Statistics, 29(4): 758--770.
 
-Tsagris M., Papastamoulis P. and Kato S. (2025). Directional data analysis using the spherical Cauchy and the Poisson kernel-based distribution.
+Tsagris M., Papastamoulis P. and Kato S. (2025). Directional data analysis using the
+spherical Cauchy and the Poisson kernel-based distribution.
 Statistics and Computing, 35:51.
 }
 

@@ -1,5 +1,6 @@
 \name{MLE of the ESAG distribution in arbitrary dimensions}
 \alias{esag.mle}
+\alias{esag.mle2}
 \alias{esag.nr}
 \alias{ESAGd.mle}
 
@@ -13,6 +14,7 @@ MLE of the ESAG distribution.
 
 \usage{
 esag.mle(y, full = FALSE, tol = 1e-06)
+esag.mle2(y, full = FALSE, tol = 1e-06)
 esag.nr(y, tol = 1e-06, maxiters = 100)
 ESAGd.mle(y, full = FALSE)
 }
@@ -34,11 +36,13 @@ The maximum number of iterations the Newton-Raphson algorithm will perform.
 
 \details{
 MLE of the MLE of the ESAG distributiontribution, on the sphere, is implemented.
-ESAG stands for Elliptically Symmetric Angular Gaussian and it was suugested by Paine et al. (2018).
-Unlike the projected normal distribution this is rotationally symmetric and is a competitor
-of the spherical Kent distribution (which is also elliptically symmetric). ESAG was then generalized
-to arbitrary dimensions by Yu and Huang (2024). The esag.nr() was implemented by Claude Opus 5.5,
-and I did some minor modifications.
+ESAG stands for Elliptically Symmetric Angular Gaussian and it was suugested by Paine et al.
+(2018). Unlike the projected normal distribution this is rotationally symmetric and is a
+competitor of the spherical Kent distribution (which is also elliptically symmetric).
+esag.mle2() refers to a new parameterization of ESAG which disentangles the mean direction
+from the norm of the mean vector. ESAG was then generalized to arbitrary dimensions by
+Yu and Huang (2024). The esag.nr() was implemented by Claude Opus 5.5, and I did some
+minor modifications.
 }
 
 \value{
@@ -86,7 +90,8 @@ Mardia, K. V. and Jupp, P. E. (2000). Directional statistics. Chicester: John Wi
 \author{
 Michail Tsagris and Zehao Yu.
 
-R implementation and documentation: Michail Tsagris \email{mtsagris@uoc.gr} and Zehao Yu \email{zehaoy@email.sc.edu}.
+R implementation and documentation: Michail Tsagris \email{mtsagris@uoc.gr} and Zehao Yu
+\email{zehaoy@email.sc.edu}.
 }
 %\note{
 %%  ~~further notes~~
